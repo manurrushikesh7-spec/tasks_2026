@@ -1,0 +1,18 @@
+this is my task 12th 
+to mention my observations and to explain about the stack overflow.
+
+*stack overflow is the world's largest public question-and-answer platform for software developers, engineer's, data scientists, AI agents, used to find, share, build, technical knowledge.
+*the stack overflow provides features such as customers ,security ,use-cases, integrations,services,pricing..
+*there are three categorical types in stack overflow
+*stack internal
+*stack data licensing
+*stack ads
+* we can build an resources and partnerships ,we can communicate with an expert..
+* software developers, engineers, data scientists, AI agents, can create and use the teams for solving Q&A, engage, sharing knowledge with AI agents and to overflow data into third-party enterprise tools 
+* stack overflow provides ingestion, structure ,validate, engage
+* ingestion is used to convert an unstructured, scattered documentation into structured data 
+* by using the structure we can sort , tag , collect , what the company knows.
+* validate is used to integrating stack overflow data into the third party enterprise tools , between developers via community features
+* they provide safe, secure , private
+* pricing is used for to share its private knowledge (stack internal) for advertising and data licensing
+* they provide services .init() , .scale () , .build ()

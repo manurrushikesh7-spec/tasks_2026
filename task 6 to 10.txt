@@ -1,0 +1,134 @@
+# + (add): add right operand from the left operand
+num_1 = 10
+num_2 = 5
+result = num_1 + num_2
+print(result)
+
+# - (sub): sub right opearnd from the left operand
+num_1 = 10
+num_2 = 5
+result = num_1-num_2
+print(result)
+
+# * (mult): mult right operand from the left operand
+num_1 = 10
+num_2 = 10
+result = num_1*num_2
+print(result)
+
+# / (div): div right operand from the left operand
+num_1 = 5
+num_2 = 10
+result = num_1/num_2
+print(result)
+
+#(//)
+num_1 = 10
+num_2 = 3
+result = num_1 // num_2
+print(result)
+
+
+# %
+num_1 = 30
+num_2 = 40
+result = num_1 % num_2
+print(result)
+
+
+num_1 = 10
+num_2 = 5
+result =(num_1+num_2)**2
+print(result)
+
+a = 15
+b = 3
+
+addition = a+b
+subtraction = a-b
+multplication = a * b
+division = a / b
+remainder = a % b
+floor_division = a //b
+exponentiation = a ** b
+
+print(addition, subtraction, multplication,division, remainder,floor_division,exponentiation) 
+
+#compound  assigment operators
+age = 15
+age+= 4 #eq--> age = age + 4
+print(age)
+
+num_1 = 10
+num_1 -=2 #eq--> num_1 = num_1 - 2
+print(num_1)
+
+#*/= 
+num_1 = 10
+num_2 = 5
+print(num_1*num_2)
+
+#%=
+num_1 = 5
+num_2 = 2
+print(num_1%num_2)
+
+#comparison operators
+#product_cost1 = 500
+#product_cost2 = 100
+#print(product_cost1 == product_cost2)
+
+product_cost1 = 500
+product_cost2 = 300
+print(product_cost1 < product_cost2)
+print(product_cost1>product_cost2)
+print(product_cost1 >= product_cost2)
+print(product_cost1 <= product_cost2)
+print(product_cost1!=product_cost2)
+
+#logical operators
+#and
+user_name = "rushi"
+password = 1234
+#print(user_name == "rushi" and password == 1234)
+print(user_name == "rushi" or password == 1234)
+
+#identity operators:
+#num_1 = 24
+#num_2 = 12
+#print(num_1 is num_2)
+#num_1 = 10
+#num_2 = 10
+#print(num_1 is num_2)
+
+#num_1 = 555
+#num_2 = 222
+#print(num_1 is not num_2)
+
+#num_1 = 122
+#num_2 = 256
+#print(num_1 is not num_2)
+
+#num_1 = 333
+#num_2 = 333
+#print(num_1 is not num_2)
+
+#membership operators
+#student_data = [10,20,30,40,50,60]
+#print(70 in student_data)
+
+#sample = "welcome to dubai country"
+#print("usa" in sample)
+#print("dubai" in sample)
+
+#product_cost = 20000
+#discount = 3000
+#result = product_cost * (discount/100)
+#product_cost -= result
+#print(product_cost)
+
+#num_1 = 10
+#num_2 = 5
+#result = num_2 ** num_1
+#print(result)
+#print(f"base value is {num_2} and expo value is {num_1} result is {num_2 ** num_1}")
